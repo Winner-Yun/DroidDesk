@@ -12,13 +12,13 @@
 
 ## Downloads (Latest Release v1.0.2)
 
-| File | Version | Architecture | Size | SHA256 Checksum | Direct Download Link |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **DroidDesk-Setup-v1.0.2.exe** | **1.0.2 (Latest)** | Windows x64 | ~89 MB | `3b4c4bc64dc438474ed360f2...` | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
-| **droiddesk_1.0.2_amd64.deb** | **1.0.2 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | `d758597588ae00710718d3ff...` | [⬇️ Download v1.0.2 .deb](installer/droiddesk_1.0.2_amd64.deb) |
-| **droiddesk_1.0.2_linux_x64.tar.gz** | **1.0.2 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | `de09c86d0fc2b5617dea6343...` | [⬇️ Download v1.0.2 .tar.gz](installer/droiddesk_1.0.2_linux_x64.tar.gz) |
-| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | `17089bd0daddae2707d2c0cd...` | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
-| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | `fee2f11b174fb6557a9da15a...` | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
+| File | Version | Architecture | Size | Direct Download Link |
+| :--- | :---: | :---: | :---: | :--- |
+| **DroidDesk-Setup-v1.0.2.exe** | **1.0.2 (Latest)** | Windows x64 | ~89 MB | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
+| **droiddesk_1.0.2_amd64.deb** | **1.0.2 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.2 .deb](installer/droiddesk_1.0.2_amd64.deb) |
+| **droiddesk_1.0.2_linux_x64.tar.gz** | **1.0.2 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.2 .tar.gz](installer/droiddesk_1.0.2_linux_x64.tar.gz) |
+| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
+| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
 
 *Full checksums for all installer packages are available in [installer/SHA256SUMS.txt](installer/SHA256SUMS.txt).*
 
