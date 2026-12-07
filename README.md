@@ -12,14 +12,16 @@
 
 ## Downloads (Latest Release v1.0.3)
 
-| File | Version | Architecture | Size | SHA256 Checksum | Direct Download Link |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **DroidDesk-Setup-v1.0.3.exe** | **1.0.3 (Latest)** | Windows x64 | ~59 MB | `ce8dea2976a6e6d7b2902d58...` | [⬇️ Download v1.0.3 Setup](installer/DroidDesk-Setup-v1.0.3.exe) |
-| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | `b7ff02b834562a10a23b9b41...` | [⬇️ Download v1.0.3 .deb](installer/droiddesk_1.0.3_amd64.deb) |
-| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | `7f1ff33440fa0d3671dcb507...` | [⬇️ Download v1.0.3 .tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
-| **DroidDesk-Setup-v1.0.2.exe** | 1.0.2 | Windows x64 | ~59 MB | `3b4c4bc64dc438474ed360f2...` | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
-| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | `17089bd0daddae2707d2c0cd...` | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
-| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | `fee2f11b174fb6557a9da15a...` | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
+| File | Version | Architecture | Size | Direct Download Link |
+| :--- | :---: | :---: | :---: | :--- |
+| **DroidDesk-Setup-v1.0.3.exe** | **1.0.3 (Latest)** | Windows x64 | ~59 MB | [⬇️ Download v1.0.3 Setup](installer/DroidDesk-Setup-v1.0.3.exe) |
+| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.3 .deb](installer/droiddesk_1.0.3_amd64.deb) |
+| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.3 .tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
+| **DroidDesk-Setup-v1.0.2.exe** | 1.0.2 | Windows x64 | ~59 MB | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
+| **droiddesk_1.0.2_amd64.deb** | 1.0.2 | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.2 .deb](installer/droiddesk_1.0.2_amd64.deb) |
+| **droiddesk_1.0.2_linux_x64.tar.gz** | 1.0.2 | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.2 .tar.gz](installer/droiddesk_1.0.2_linux_x64.tar.gz) |
+| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
+| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
 
 *Full checksums for all installer packages are available in [installer/SHA256SUMS.txt](installer/SHA256SUMS.txt).*
 
@@ -110,6 +112,45 @@
 - **Screen Mirror & Record**: Go to **Device Control** or **Screen Mirror** to interact with your physical phone or virtual emulator in real-time and record test sessions.
 - **Logcat**: Monitor live system and app logs with color-coded severity levels and instant regex search.
 - **Automated Smoke Test**: Push the active APK to your target hardware or virtual emulator for autonomous install, launch, crash observation, and screenshot validation.
+
+---
+
+## What's New in v1.0.3
+
+> **DroidDesk v1.0.3 — Multi-Format Scan Export, Guided Wi-Fi ADB & Adaptive Dark/Light UI**
+> Introduces **multi-format Security Scan exports**, a **guided Wi-Fi ADB connection modal** with one-click USB-to-TCP/IP switching, and **full Dark & Light Mode UI parity** across every page, table, dropdown, and dialog.
+
+![DroidDesk v1.0.3 Preview](docs/screenshots/v1.0.3_preview.png)
+
+### 1. Multi-Format Security Scan Export (`JSON`, `CSV`, `Markdown`, `HTML`, `PDF`)
+
+![Multi-Format Security Scan Export](docs/screenshots/v1.0.3_secret_export.png)
+
+- **Export Dropdown Menu**: Click **Export** on the Secret Scanner page to choose between `.json`, `.csv`, `.md`, `.html`, and `.pdf` formats.
+- **Provenance & Privacy**: Every exported finding stays linked to its source file and extraction method (`scanner`, `dex_strings`, `libapp_strings`, etc.) while keeping secret values masked.
+- **Clear Disabled State**: The **Export** button dims cleanly when no findings are available and enables with a pointer cursor once a scan completes.
+
+### 2. Guided Wi-Fi ADB Connection Modal
+
+![Guided Wi-Fi ADB Connection Modal](docs/screenshots/v1.0.3_wifi_modal.png)
+
+- **Connect Android Device via Wi-Fi**: Clicking **Connect Wi-Fi** on the Devices page now opens a dedicated modal with step-by-step instructions for both **Android 11+ Wireless Debugging** and **USB-to-TCP/IP (Android 10 & below)**.
+- **IP-Only Input**: Enter just the device IP address (e.g., `192.168.1.50`) — default ADB port `5555` is applied automatically.
+- **One-Click `Enable Wi-Fi Mode`**: Restarts ADB in TCP/IP mode on port `5555` for a USB-connected phone and auto-fills its detected local Wi-Fi IP.
+
+### 3. Full Dark & Light Mode UI Parity
+
+![Dark Mode UI Parity](docs/screenshots/v1.0.3_dark_mode.png)
+
+- **Adaptive Dialogs & Popups**: Styled `QMenu` dropdowns, `QComboBox` lists, `QToolTip`, `QGroupBox`, and all 8 modal dialogs to follow the active Dark/Light theme.
+- **Readable Tables & Detail Panels**: Fixed `FindingsModel` table text, `SecurityPage` detail cards, `DevicesPage` cards, `RecordingsPage`, `ScreenPage`, and `SettingsPage` so no text or button loses contrast in Light Mode.
+
+### 4. Bug Fixes
+
+![Create Android Virtual Device Wizard](docs/screenshots/v1.0.3_emulator_wizard.png)
+
+- **Create Emulator Wizard**: Fixed an `AttributeError` when initializing device profile and system image selection before footer buttons were built.
+- **Security Detail Layout**: Fixed overlapping `Extraction` and `Line` labels in the Location & Environment grid.
 
 ---
 
