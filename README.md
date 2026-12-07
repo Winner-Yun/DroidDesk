@@ -12,14 +12,14 @@
 
 ## Downloads (Latest Release v1.0.3)
 
-| File | Version | Architecture | Size | SHA256 Checksum | Direct Download Link |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **DroidDesk-Setup-v1.0.3.exe** | **1.0.3 (Latest)** | Windows x64 | ~59 MB | `ce8dea2976a6e6d7b2902d58...` | [⬇️ Download v1.0.3 Setup](installer/DroidDesk-Setup-v1.0.3.exe) |
-| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | `b7ff02b834562a10a23b9b41...` | [⬇️ Download v1.0.3 .deb](installer/droiddesk_1.0.3_amd64.deb) |
-| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | `7f1ff33440fa0d3671dcb507...` | [⬇️ Download v1.0.3 .tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
-| **DroidDesk-Setup-v1.0.2.exe** | 1.0.2 | Windows x64 | ~59 MB | `3b4c4bc64dc438474ed360f2...` | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
-| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | `17089bd0daddae2707d2c0cd...` | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
-| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | `fee2f11b174fb6557a9da15a...` | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
+| File | Version | Architecture | Size | Direct Download Link |
+| :--- | :---: | :---: | :---: | :--- |
+| **DroidDesk-Setup-v1.0.3.exe** | **1.0.3 (Latest)** | Windows x64 | ~59 MB | [⬇️ Download v1.0.3 Setup](installer/DroidDesk-Setup-v1.0.3.exe) |
+| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.3 .deb](installer/droiddesk_1.0.3_amd64.deb) |
+| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.3 .tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
+| **DroidDesk-Setup-v1.0.2.exe** | 1.0.2 | Windows x64 | ~59 MB | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
+| **DroidDesk-Setup-v1.0.1.exe** | 1.0.1 | Windows x64 | ~218 MB | [⬇️ Download v1.0.1 Setup](installer/DroidDesk-Setup-v1.0.1.exe) |
+| **DroidDesk-Setup-v1.0.0.exe** | 1.0.0 | Windows x64 | ~217 MB | [⬇️ Download v1.0.0 Setup](installer/DroidDesk-Setup-v1.0.0.exe) |
 
 *Full checksums for all installer packages are available in [installer/SHA256SUMS.txt](installer/SHA256SUMS.txt).*
 
@@ -110,6 +110,12 @@
 - **Screen Mirror & Record**: Go to **Device Control** or **Screen Mirror** to interact with your physical phone or virtual emulator in real-time and record test sessions.
 - **Logcat**: Monitor live system and app logs with color-coded severity levels and instant regex search.
 - **Automated Smoke Test**: Push the active APK to your target hardware or virtual emulator for autonomous install, launch, crash observation, and screenshot validation.
+
+---
+
+## What's New in v1.0.3
+
+![DroidDesk v1.0.3 Preview](docs/screenshots/v1.0.3_preview.png)
 
 ---
 
