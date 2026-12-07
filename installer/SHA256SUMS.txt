@@ -1,0 +1,7 @@
+fee2f11b174fb6557a9da15a20219d3c5fa8d34e7cf1f74f3f8fa3b63bb428a7 *DroidDesk-Setup.exe
+fee2f11b174fb6557a9da15a20219d3c5fa8d34e7cf1f74f3f8fa3b63bb428a7 *DroidDesk-Setup-v1.0.0.exe
+17089bd0daddae2707d2c0cd393c0489a847b684180ade3cb7145ff60d049ebd *DroidDesk-Setup-v1.0.1.exe
+3b4c4bc64dc438474ed360f2ec1c79b846e8a8e10c9282132db68085c059887b *DroidDesk-Setup-v1.0.2.exe
+ce8dea2976a6e6d7b2902d58265532006707e13d9dcb36c57fd9ef307d8223d4  DroidDesk-Setup-v1.0.3.exe
+7f1ff33440fa0d3671dcb50767f154d00faaa4df20c667ed85e2949c30252a71  droiddesk_1.0.3_linux_x64.tar.gz
+b7ff02b834562a10a23b9b41338e55b2ccc0df7c16a7e0f88bbdb5586d0c2831  droiddesk_1.0.3_amd64.deb
