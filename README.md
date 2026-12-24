@@ -1,8 +1,8 @@
  # DroidDesk - Local Android Development & APK Analysis Companion
 
 [![Release](https://img.shields.io/badge/Release-v1.0.3-blue.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%2064--bit-0078D6.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
-[![Architecture](https://img.shields.io/badge/Architecture-x64-green.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
+[![Architecture](https://img.shields.io/badge/Architecture-x64%20%7C%20arm64-green.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
 [![Android SDK](https://img.shields.io/badge/Android%20SDK-Emulator%20%26%20AVD-brightgreen.svg)](installer/DroidDesk-Setup-v1.0.3.exe)
 [![License](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE.txt)
 
@@ -15,8 +15,12 @@
 | File | Version | Architecture | Size | Direct Download Link |
 | :--- | :---: | :---: | :---: | :--- |
 | **DroidDesk-Setup-v1.0.3.exe** | **1.0.3 (Latest)** | Windows x64 | ~59 MB | [⬇️ Download v1.0.3 Setup](installer/DroidDesk-Setup-v1.0.3.exe) |
-| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.3 .deb](installer/droiddesk_1.0.3_amd64.deb) |
-| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.3 .tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
+| **DroidDesk-macOS-arm64.zip** | **1.0.3 (Latest)** | macOS Apple Silicon (`arm64`) | ~106 MB | [⬇️ Download v1.0.3 macOS arm64](installer/DroidDesk-macOS-arm64.zip) |
+| **DroidDesk-macOS-x86_64.zip** | **1.0.3 (Latest)** | macOS Intel (`x86_64`) | ~116 MB | [⬇️ Download v1.0.3 macOS x86_64](installer/DroidDesk-macOS-x86_64.zip) |
+| **droiddesk_1.0.3_amd64.deb** | **1.0.3 (Latest)** | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.3 .deb (amd64)](installer/droiddesk_1.0.3_amd64.deb) |
+| **droiddesk_1.0.3_arm64.deb** | **1.0.3 (Latest)** | Linux arm64 (`.deb`) | ~349 MB | [⬇️ Download v1.0.3 .deb (arm64)](installer/droiddesk_1.0.3_arm64.deb) |
+| **droiddesk_1.0.3_linux_x64.tar.gz** | **1.0.3 (Latest)** | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.3 .tar.gz (x64)](installer/droiddesk_1.0.3_linux_x64.tar.gz) |
+| **droiddesk_1.0.3_linux_arm64.tar.gz** | **1.0.3 (Latest)** | Linux arm64 (`.tar.gz`) | ~349 MB | [⬇️ Download v1.0.3 .tar.gz (arm64)](installer/droiddesk_1.0.3_linux_arm64.tar.gz) |
 | **DroidDesk-Setup-v1.0.2.exe** | 1.0.2 | Windows x64 | ~59 MB | [⬇️ Download v1.0.2 Setup](installer/DroidDesk-Setup-v1.0.2.exe) |
 | **droiddesk_1.0.2_amd64.deb** | 1.0.2 | Linux amd64 (`.deb`) | ~361 MB | [⬇️ Download v1.0.2 .deb](installer/droiddesk_1.0.2_amd64.deb) |
 | **droiddesk_1.0.2_linux_x64.tar.gz** | 1.0.2 | Linux x64 (`.tar.gz`) | ~361 MB | [⬇️ Download v1.0.2 .tar.gz](installer/droiddesk_1.0.2_linux_x64.tar.gz) |
@@ -44,16 +48,31 @@
 6. Launch **DroidDesk** from your Desktop or Start Menu.
    - **To Uninstall:** Open **Windows Settings > Apps > Installed apps**, search for **DroidDesk**, and click **Uninstall**.
 
+#### macOS (`.zip` — Apple Silicon `arm64` & Intel `x86_64`)
+1. Download the `.zip` package for your Mac:
+   - **Apple Silicon (`arm64` — M1/M2/M3/M4):** **[DroidDesk-macOS-arm64.zip](installer/DroidDesk-macOS-arm64.zip)**
+   - **Intel (`x86_64`):** **[DroidDesk-macOS-x86_64.zip](installer/DroidDesk-macOS-x86_64.zip)**
+2. Unzip the archive (double-click in Finder or run `unzip DroidDesk-macOS-*.zip`).
+3. Move `DroidDesk.app` into your `/Applications` folder.
+4. *(If macOS Gatekeeper warns that the app is from an unidentified developer)* Remove the quarantine attribute in Terminal:
+   ```bash
+   xattr -cr /Applications/DroidDesk.app
+   ```
+5. Launch **DroidDesk** from **Applications** or Spotlight.
+   - **To Uninstall:** Drag `DroidDesk.app` from `/Applications` to the Trash.
+
 #### Linux (`.deb` — Ubuntu / Debian / Linux Mint / Pop!_OS)
-1. Download **[droiddesk_1.0.3_amd64.deb](installer/droiddesk_1.0.3_amd64.deb)**.
+1. Download the `.deb` package for your CPU architecture:
+   - **x86_64 (`amd64`):** **[droiddesk_1.0.3_amd64.deb](installer/droiddesk_1.0.3_amd64.deb)**
+   - **ARM64 (`arm64`):** **[droiddesk_1.0.3_arm64.deb](installer/droiddesk_1.0.3_arm64.deb)**
 2. *(Optional)* Verify the SHA256 checksum:
    ```bash
-   sha256sum droiddesk_1.0.3_amd64.deb
+   sha256sum droiddesk_1.0.3_*.deb
    ```
 3. Install the package using `apt` (this automatically resolves and installs any required system dependencies):
    ```bash
    sudo apt update
-   sudo apt install ./droiddesk_1.0.3_amd64.deb
+   sudo apt install ./droiddesk_1.0.3_amd64.deb   # or ./droiddesk_1.0.3_arm64.deb
    ```
 4. *(Recommended for physical Android devices)* Add your user to the `plugdev` group so ADB can access USB devices without `sudo`:
    ```bash
@@ -64,15 +83,18 @@
    - **To Uninstall:** Run `sudo apt remove droiddesk`.
 
 #### Linux (`.tar.gz` — Portable / Fedora / Arch / Any Distro)
-1. Download **[droiddesk_1.0.3_linux_x64.tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz)**.
+1. Download the `.tar.gz` archive for your CPU architecture:
+   - **x86_64 (`x64`):** **[droiddesk_1.0.3_linux_x64.tar.gz](installer/droiddesk_1.0.3_linux_x64.tar.gz)**
+   - **ARM64 (`arm64`):** **[droiddesk_1.0.3_linux_arm64.tar.gz](installer/droiddesk_1.0.3_linux_arm64.tar.gz)**
 2. *(Optional)* Verify the SHA256 checksum:
    ```bash
-   sha256sum droiddesk_1.0.3_linux_x64.tar.gz
+   sha256sum droiddesk_1.0.3_linux_*.tar.gz
    ```
 3. Extract the archive to a permanent location (for example, `~/Applications/droiddesk`):
    ```bash
    mkdir -p ~/Applications/droiddesk
    tar -xzf droiddesk_1.0.3_linux_x64.tar.gz -C ~/Applications/droiddesk --strip-components=1
+   # For ARM64, use droiddesk_1.0.3_linux_arm64.tar.gz
    ```
 4. Ensure the binary is executable and launch it:
    ```bash
@@ -521,7 +543,7 @@ DroidDesk v1.0.1 includes two purpose-built diagnostic and creation tools integr
 
 ## System Requirements
 
-- **Operating System:** Windows 10 or Windows 11 (64-bit / x64).
+- **Operating System:** Windows 10 / Windows 11 (`x64`), macOS (Apple Silicon `arm64` & Intel `x86_64`), or Linux 64-bit (`x64` & `arm64` — Ubuntu, Debian, Mint, Pop!_OS, Fedora, Arch).
 - **RAM:** Minimum 4 GB (8 GB or 16 GB recommended for running Android emulators).
 - **Disk Space:** ~500 MB for DroidDesk (+ additional space for Android SDK system images if using emulators).
 - **Android SDK & Emulation:**
@@ -579,4 +601,4 @@ Go to <b>Settings</b> > <b>Tool Locator</b> inside DroidDesk:
 - [License](LICENSE.txt)
 
 ---
-*Created with for Android Developers and Security Testers.*
+*Created with love for Android Developers and Security Testers.*
